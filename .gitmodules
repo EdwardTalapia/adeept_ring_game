@@ -1,0 +1,16 @@
+[submodule "RVIZ"]
+	path = RVIZ
+	url = git@github.com:SanjivA336/RVIZ.git
+	ignore = untracked
+[submodule "simple_arm_controller_interface"]
+	path = simple_arm_controller_interface
+	url = git@github.com:tom-paliotta/simple_arm_controller_interface.git
+	ignore = untracked
+[submodule "ros2"]
+	path = ros2
+	url = git@github.com:EdwardTalapia/adeept_ros2.git
+	ignore = untracked
+[submodule "Adeept_Serial_Servo_Test"]
+	path = Adeept_Serial_Servo_Test
+	url = git@github.com:EdwardTalapia/Adeept_Serial_Servo_Test.git
+	ignore = untracked

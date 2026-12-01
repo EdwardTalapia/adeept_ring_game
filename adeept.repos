@@ -1,0 +1,29 @@
+# vcstool manifest for the ADEEPT ring game.
+#
+# Two ways to get everything:
+#   git clone --recurse-submodules <this repo>          (submodules, pinned commits)
+#   vcs import < adeept.repos                            (vcstool, tracks branches)
+#
+# The submodules below are also tracked by git (.gitmodules); this file lets
+# `vcs pull`, `vcs status`, `vcs log` operate on all of them at once:
+#   vcs status .        vcs pull .        vcs custom --args log --oneline -3
+#
+# adeept_urdf (URDF + meshes) is a workspace dependency, not a submodule:
+# see deps.repos.
+repositories:
+  RVIZ:
+    type: git
+    url: git@github.com:SanjivA336/RVIZ.git
+    version: main
+  simple_arm_controller_interface:
+    type: git
+    url: git@github.com:tom-paliotta/simple_arm_controller_interface.git
+    version: main
+  ros2:
+    type: git
+    url: git@github.com:EdwardTalapia/adeept_ros2.git
+    version: main
+  Adeept_Serial_Servo_Test:
+    type: git
+    url: git@github.com:EdwardTalapia/Adeept_Serial_Servo_Test.git
+    version: main

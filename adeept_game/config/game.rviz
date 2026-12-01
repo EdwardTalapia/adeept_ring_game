@@ -1,0 +1,61 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    # Floor grid, 5 cm squares
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.05
+      Value: true
+    # Solid arm = where arm actually is
+    - Class: rviz_default_plugins/RobotModel
+      Name: Arm
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Durability Policy: Transient Local
+        Value: /robot_description
+      Value: true
+    # See-through preview arm = where it would go
+    - Class: rviz_default_plugins/RobotModel
+      Name: Preview arm
+      Enabled: true
+      Alpha: 0.35
+      Description Source: Topic
+      Description Topic:
+        Durability Policy: Transient Local
+        Value: /preview/robot_description
+      TF Prefix: preview
+      Value: true
+    # Score / status text from game_coordinator
+    - Class: rviz_default_plugins/Marker
+      Name: Game HUD
+      Enabled: true
+      Topic:
+        Value: /game/hud
+      Value: true
+    # Target ring
+    - Class: rviz_default_plugins/Marker
+      Name: Target ring
+      Enabled: true
+      Topic:
+        Value: /target_marker
+      Value: true
+  Enabled: true
+  Global Options:
+    Fixed Frame: base_link
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  # Camera close to arm (default is way too far)
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.6
+      Focal Point:
+        Z: 0.1
+      Value: Orbit (rviz)

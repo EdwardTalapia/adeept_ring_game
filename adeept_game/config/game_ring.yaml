@@ -1,0 +1,19 @@
+# Ring settings for the REAL ADEEPT arm (meters from base_link).
+# Passed to RVIZ/src/target_marker.py instead of RVIZ/config/ring.yaml, which is
+# sized for the placeholder arm. These are estimates from the URDF joint origins
+# (shoulder ~6 cm up, ~13-16 cm reach). Tune them on the real arm:
+#   park the arm tip where you want a ring, then:  ros2 topic pub --once /game/ring_here std_msgs/msg/Empty
+target_marker_node:
+  ros__parameters:
+    ring_x: 0.08
+    ring_y: 0.06
+    ring_z: 0.12
+    ring_diameter: 0.05     # hit = tip within 2.5 cm of the ring centre
+    ring_thickness: 0.008
+
+    # Limits for random ring spots (used after every hit)
+    shoulder_height: 0.06
+    min_reach: 0.07
+    max_reach: 0.13
+    max_turn: 1.57          # radians either side of +x
+    min_move: 0.05

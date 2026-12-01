@@ -1,0 +1,11 @@
+# colcon
+build/
+install/
+log/
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+# calibrate_servo backups
+*.bak

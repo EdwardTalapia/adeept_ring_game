@@ -1,0 +1,8 @@
+# ROS workspace dependencies that live OUTSIDE this repo (in ~/ros2_ws/src).
+# Kept out of the repo so colcon never sees two copies of the same package.
+#   cd ~/ros2_ws/src && vcs import --skip-existing < /path/to/repo/deps.repos
+repositories:
+  ADEEPT_modules/ADEEPT_urdf:
+    type: git
+    url: git@github.com:EdwardTalapia/ADEEPT_urdf.git
+    version: master
