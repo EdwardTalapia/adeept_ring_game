@@ -1,4 +1,6 @@
 # ADEEPT Ring Game
+link to class presentation: https://docs.google.com/presentation/d/1E3e0xSnl3kh--t4xFtMB0hZk6GmKzcDq/edit?usp=sharing&ouid=100648169141920158491&rtpof=true&sd=true
+
 
 Drive the physical ADEEPT arm with an Xbox controller to put its gripper through
 rings in RViz. You aim a see-through **preview arm**, press **A** to "shoot", the
